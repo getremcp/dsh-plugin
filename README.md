@@ -47,6 +47,10 @@ Nothing is registered twice: if a `remcp` server already exists, for example fro
 - Issues: <https://github.com/getremcp/dsh-plugin/issues>
 - Support: <https://remcp.site/support>
 
+## Releasing
+
+See [RELEASING.md](RELEASING.md). Releases are published by GitHub Actions with npm trusted publishing and provenance.
+
 ## License
 
 MIT
