@@ -12,9 +12,11 @@ Both plugins register their server through `ctx.mcpManager` and stay inactive wh
 ## Install
 
 ```sh
-dsh plugin --profile <profile> add @remcp/dsh-plugin
-dsh plugin --profile <profile> add @remcp/dsh-docsy
+dsh plugin --profile web add @remcp/dsh-plugin
+dsh plugin --profile web add @remcp/dsh-docsy
 ```
+
+Replace `web` with your profile name when it differs.
 
 ## Develop
 
