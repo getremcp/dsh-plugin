@@ -4,7 +4,7 @@ DeepSeek Harness bundles that connect [ReMCP](https://remcp.site) and [Docsy](ht
 
 | Package | Server | Auth | Harness |
 |---|---|---|---|
-| [`@remcp/dsh-plugin`](packages/remcp) | `https://remcp.site/mcp` | OAuth 2.1 + PKCE via the MCP manager | `>=0.2.3-alpha.3` |
+| `@remcp/dsh-plugin` (repository root) | `https://remcp.site/mcp` | OAuth 2.1 + PKCE via the MCP manager | `>=0.2.3-alpha.3` |
 | [`@remcp/dsh-docsy`](packages/docsy) | `https://docsy.remcp.site/mcp/public` | none (public evaluator) | `>=0.2.0` |
 
 Both plugins register their server through `ctx.mcpManager` and stay inactive when a server with the same name already exists, so they never fight the MCP Connector marketplace for a `remcp` or `docsy` entry.
@@ -22,7 +22,7 @@ dsh plugin --profile <profile> add @remcp/dsh-docsy
 npm test
 ```
 
-Node.js 22 or newer. Each package is published independently from `packages/<name>`.
+Node.js 22 or newer. The ReMCP plugin lives at the repository root; Docsy is published from `packages/docsy`.
 
 ## Links
 
