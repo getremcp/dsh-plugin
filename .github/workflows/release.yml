@@ -1,9 +1,8 @@
 name: release
 
-# Manual only until npm trusted publishing is configured for this package:
-# npmjs.com -> @remcp/dsh-plugin -> Settings -> Trusted Publisher -> GitHub Actions
-# (organization getremcp, repository dsh-plugin, workflow release.yml).
 on:
+  push:
+    tags: ['v*']
   workflow_dispatch:
 
 permissions:

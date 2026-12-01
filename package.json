@@ -1,6 +1,6 @@
 {
   "name": "@remcp/dsh-plugin",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Connect ReMCP to DeepSeek Harness and operate the computers you explicitly pair.",
   "keywords": [
     "dsh-plugin",
