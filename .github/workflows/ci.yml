@@ -22,6 +22,4 @@ jobs:
           node-version: ${{ matrix.node }}
       - run: npm test
       - name: Inspect package contents
-        run: |
-          npm pack --dry-run
-          npm pack --workspace @remcp/dsh-docsy --dry-run
+        run: npm pack --dry-run
