@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Docsy",
+    "description": "按版本检索开发者文档，并返回带原始发布方来源链接的答案。",
+    "detail": "docs/DETAIL.md"
+  }
+}

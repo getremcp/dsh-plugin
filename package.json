@@ -1,0 +1,13 @@
+{
+  "name": "remcp-dsh-plugins",
+  "private": true,
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugins that connect ReMCP and Docsy.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node --test packages/*/test/*.test.js"
+  }
+}

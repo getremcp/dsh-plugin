@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ReMCP",
+    "description": "Operate the Windows, macOS, and Linux computers you explicitly pair: files, terminal, desktop UI, browser automation, diagnostics, and documents.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "@remcp/dsh-docsy",
+  "version": "0.1.0",
+  "description": "Version-aware developer documentation with source links, straight from Docsy in DeepSeek Harness.",
+  "keywords": ["dsh-plugin", "dsh", "deepseek-harness", "mcp", "docsy", "documentation"],
+  "homepage": "https://docsy.remcp.site",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getremcp/dsh-plugin.git",
+    "directory": "packages/docsy"
+  },
+  "bugs": { "url": "https://github.com/getremcp/dsh-plugin/issues" },
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": ["index.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.png", "README.md"],
+  "engines": { "dsh": ">=0.2.0" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "scripts": { "test": "node --test test/*.test.js" }
+}

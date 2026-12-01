@@ -1,0 +1,3 @@
+- insert:
+    - id: docsy-connector
+      name: '@remcp/dsh-docsy'

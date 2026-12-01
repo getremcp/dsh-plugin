@@ -1,0 +1,3 @@
+- insert:
+    - id: remcp-connector
+      name: '@remcp/dsh-plugin'
