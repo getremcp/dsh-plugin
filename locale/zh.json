@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "ReMCP",
-    "description": "操作你主动配对的 Windows、macOS 和 Linux 电脑：文件、终端、桌面界面、浏览器自动化、系统诊断与文档。",
+    "description": "操作你主动配对的电脑。新增 ReMCP 工具，用于文件、终端、桌面界面、浏览器自动化、系统诊断与文档。安装后在 DeepSeek Harness 中授权 ReMCP 并确认权限范围；令牌保存在 Harness 凭据库中。需要支持 MCP OAuth 的 DeepSeek Harness 0.2.3 或更高版本。设备仅在其代理在线时可用；写入、删除和终端操作会改变设备状态，请先确认目标。若已存在 remcp 服务器（例如来自 MCP Connector 市场），本插件保持未启用。",
     "detail": "docs/DETAIL.md"
   }
 }

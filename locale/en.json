@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "ReMCP",
-    "description": "Operate the Windows, macOS, and Linux computers you explicitly pair: files, terminal, desktop UI, browser automation, diagnostics, and documents.",
+    "description": "Operate the computers you explicitly pair. Adds ReMCP tools for files, terminal, desktop UI, browser automation, diagnostics, and documents. Install, then authorize ReMCP in DeepSeek Harness and approve the scopes; tokens stay in the Harness credential store. Requires DeepSeek Harness 0.2.3 or newer with MCP OAuth support. Devices answer only while their agent is online; write, delete, and terminal actions change device state, so confirm the target first. Stays inactive when a remcp server already exists, for example from the MCP Connector marketplace.",
     "detail": "docs/DETAIL.md"
   }
 }

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A harness node sends authorized tool calls to a paired computer">
+  <defs>
+    <linearGradient id="link" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect x="36" y="60" width="150" height="180" rx="18" fill="none" stroke="#3b82f6" stroke-width="4"/>
+  <rect x="58" y="84" width="106" height="10" rx="5" fill="#3b82f6" fill-opacity="0.55"/>
+  <rect x="58" y="106" width="72" height="10" rx="5" fill="#3b82f6" fill-opacity="0.35"/>
+  <rect x="58" y="136" width="106" height="64" rx="10" fill="#3b82f6" fill-opacity="0.12" stroke="#3b82f6" stroke-width="3"/>
+  <path d="M186 150 H 268" stroke="url(#link)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M254 138 L 272 150 L 254 162" fill="none" stroke="#3b82f6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="300" cy="150" r="26" fill="none" stroke="#3b82f6" stroke-width="4"/>
+  <path d="M300 136 v18 m0 0 l-9 -9 m9 9 l9 -9" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="360" y="70" width="244" height="160" rx="16" fill="none" stroke="#3b82f6" stroke-width="4"/>
+  <rect x="380" y="92" width="204" height="116" rx="8" fill="#3b82f6" fill-opacity="0.10" stroke="#3b82f6" stroke-width="3"/>
+  <rect x="398" y="112" width="76" height="56" rx="8" fill="none" stroke="#3b82f6" stroke-width="3"/>
+  <path d="M398 152 l20 -22 l16 18 l14 -12 l26 24" fill="none" stroke="#3b82f6" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M498 118 h64 M498 138 h64 M498 158 h44" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" stroke-opacity="0.6"/>
+  <path d="M188 236 q 68 -30 136 0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10" stroke-opacity="0.7"/>
+  <circle cx="330" cy="232" r="5" fill="#3b82f6"/>
+</svg>
